@@ -1,0 +1,7 @@
+package poo.elezione;
+
+public abstract class elezioneAstratta implements elezione
+{ //principalmente toString, in caso anche gli altri
+	//toString diciamo numero votanti, maggioranza assoluta e stampa di tutte le schede
+
+}

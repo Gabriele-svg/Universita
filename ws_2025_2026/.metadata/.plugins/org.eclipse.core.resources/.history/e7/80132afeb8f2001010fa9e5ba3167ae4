@@ -1,0 +1,43 @@
+package poo.elezione;
+
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+public interface elezione extends Iterable<int[]>
+{	default int numeroCandidati() //ritorna il numero di candidati
+	{	Iterator<int[]> it = this.iterator();
+		if(!it.hasNext())
+		{	throw new IllegalArgumentException("Non ci sono votanti");
+		}
+		else
+		{	return it.next().length;
+		}
+			
+	}
+	default int numeroVotanti()//numero delle schede valide
+	{	int c = 0;
+		for(int []e: this)
+		{	++c;
+		}
+		return c;
+	}
+	default int maggioranzaAssoluta() { return (numeroVotanti() / 2) + 1;
+	}
+	int numeroSchedeNulle();
+	int[]	scrutinio()
+	{	Map<Integer,Integer> voti = new HashMap<>();
+		
+	}
+	//introduco delle mappe, la prima numero candidato e numero voti
+	//seconda mappa, candidati eliminati
+	
+	
+	
+	
+	// prima posizione nome del vincitore seconda posizione numero dei voti
+	//se c'è parità ritorno un array di elementi con -1, -1
+	//si può scrivere
+	
+
+}

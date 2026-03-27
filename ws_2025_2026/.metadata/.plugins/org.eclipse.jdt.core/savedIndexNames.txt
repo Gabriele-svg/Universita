@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/Users/gabriele/eclipse-workspace/ws_2025_2026/.metadata/.plugins/org.eclipse.jdt.core
+208525992.index
+2937216763.index
+1865797976.index

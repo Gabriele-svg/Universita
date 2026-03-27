@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;poo_corsoB&apos;&#x0A;- Original project: &apos;poo_corsoB&apos;&#x0A;- Original element: &apos;poo.triple.Triplr.java&apos;" description="Delete element" element1="/src&lt;poo.triple{Triplr.java" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1767973137978" subPackages="false" version="1.0"/>
+</session>

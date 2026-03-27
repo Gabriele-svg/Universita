@@ -1,0 +1,39 @@
+La codifica digitale
+
+Le macchine digitali comprendono numeri, quindi tutte le informazioni da loro gestite sono scritte in forma di numeri.
+
+Anche i programmi che creiamo sono gestiti e trasmessi in forma numerica.
+
+La differenza tra analogico e digitale è il modo in cui vengono memorizzate le informazioni.
+
+I numeri che rappresentano queste informazioni sono numeri binari,
+Questa tradurzione dell'informazione gesita in numeri si chiama codifica digitale.
+
+Durante la codifica digitale bisogna evitare le ambiguità, che possono essere date dalla rappresentazione dello stesso concetto in più modi,
+o da errori di linguaggio (ovvero lo stesso termine che indica più concetti diversi).
+
+Nella codifica usiamo dei simboli.
+
+Un insieme di simboli combinati tra di loro si chiama configurazione.
+
+Nella codifica si associa ad ogni configurazione una particolare informazione.
+
+La sintassi di un linguaggio ci permette di dire se una configurazione è corretta o no.
+Dunque la sintassi è un insieme di regole che ci permettono di dire se una configurazione è ben formata.
+
+A seconda del sistema di riferimento la stessa configurazione può avere più significati diversi.
+
+BIT(BInary digiT):
+
+con 1 bit si possono rappresentare 2 stati.
+
+BYTE = sequenza di 8 bit. 
+
+La possibilità di rappresentazione con i bit è di 2^n con n = numero di bit.
+
+la moltiplicazione di un numero di una base per se stesso consiste nell'aggiungere uno zero a destra
+
+Esistono tre tipi di codifiche per gli interi:
+Modulo e segno = usa un bit per rappresentare esplicitamente il segno e gli altri per rappresentare il numero stesso
+Complemento a 1 = la rappresentazione dei numeri negativi si ottiene invertendo i bit ( dove c'è zero si mette uno e viceversa)
+Complemento a 2 = 

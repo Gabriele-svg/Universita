@@ -1,0 +1,6 @@
+package poo.elezione;
+
+public abstract class elezioneAstratta implements elezione
+{
+
+}

@@ -1,0 +1,55 @@
+package poo.elezione;
+
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+public interface elezione extends Iterable<int[]>
+{	default int numeroCandidati() //ritorna il numero di candidati
+	{	Iterator<int[]> it = this.iterator();
+		if(!it.hasNext())
+		{	throw new IllegalArgumentException("Non ci sono votanti");
+		}
+		else
+		{	return it.next().length;
+		}
+			
+	}
+	default int numeroVotanti()//numero delle schede valide
+	{	int c = 0;
+		for(int []e: this)
+		{	++c;
+		}
+		return c;
+	}
+	default int maggioranzaAssoluta() { return (numeroVotanti() / 2) + 1;
+	}
+	int numeroSchedeNulle();
+	default int[]	scrutinio()
+	{	Map<Integer,Integer> voti = new HashMap<>();
+		Map<Integer, Integer> eliminati = new HashMap<>();
+		int[] ret = new int[2];
+		List<Integer> minimoVotato = new ArrayList<>();
+		int minimoValore;
+		boolean trovatoVincitore = false;
+		while(!trovatoVincitore)
+		{	for(int[] e: this)
+			{	
+			
+			}
+			
+		}
+	}
+	//introduco delle mappe, la prima numero candidato e numero voti
+	//seconda mappa, candidati eliminati tolgo dai voti e lo aggiungo a questa seconda mappa per le preferenze
+	//quando eliminiamo un candidato tutte le schede che nomineranno quel candidato come prima scelta dovremo utilizzare la seconda preferenza e in caso dopo l-nesima
+	//per tutti i candidati eliminati, dobbiamo incrementare il valore di uno per prendere la prossima preferenza
+	
+	
+	
+	// prima posizione nome del vincitore seconda posizione numero dei voti
+	//se c'è parità ritorno un array di elementi con -1, -1
+	//si può scrivere
+	
+
+}

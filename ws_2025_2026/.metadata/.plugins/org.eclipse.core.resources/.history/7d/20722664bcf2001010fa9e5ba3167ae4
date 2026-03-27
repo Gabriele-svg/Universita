@@ -1,0 +1,67 @@
+package poo.elezione;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+public interface elezione extends Iterable<int[]>
+{	default int numeroCandidati() //ritorna il numero di candidati
+	{	Iterator<int[]> it = this.iterator();
+		if(!it.hasNext())
+		{	throw new IllegalArgumentException("Non ci sono votanti");
+		}
+		else
+		{	return it.next().length;
+		}
+			
+	}
+	default int numeroVotanti()//numero delle schede valide
+	{	int c = 0;
+		for(int []e: this)
+		{	++c;
+		}
+		return c;
+	}
+	default int maggioranzaAssoluta() { return (numeroVotanti() / 2) + 1;
+	}
+	int numeroSchedeNulle();
+	default int[]	scrutinio()
+	{	Map<Integer,Integer> voti = new HashMap<>();
+		Map<Integer, Integer> eliminati = new HashMap<>();
+		List<Integer> minimoVotato = new ArrayList<>();
+		int[] ret = {-1, -1};
+		int minimoValore;
+		boolean trovatoVincitore = false;
+		while(!trovatoVincitore) //itero fino a quando non trovo un vincitore o fin quando non finisco i votanti
+		{	if(voti.isEmpty()) return ret;
+			
+			for(int[] e: this)
+			{	if(eliminati.containsKey(e[0]))
+				{	int numPreferenza = eliminati.get(e[0]);
+					voti.put(e[numPreferenza], voti.get(e[numPreferenza]) + 1);
+				}
+				else
+				{	voti.put(e[0], 1);
+				}
+			}
+			Set<Integer> chiavi = voti.keySet();
+			Iterator<Integer> it = chiavi.iterator();
+			
+		}
+	}
+	//introduco delle mappe, la prima numero candidato e numero voti
+	//seconda mappa, candidati eliminati tolgo dai voti e lo aggiungo a questa seconda mappa per le preferenze
+	//quando eliminiamo un candidato tutte le schede che nomineranno quel candidato come prima scelta dovremo utilizzare la seconda preferenza e in caso dopo l-nesima
+	//per tutti i candidati eliminati, dobbiamo incrementare il valore di uno per prendere la prossima preferenza
+	
+	
+	
+	// prima posizione nome del vincitore seconda posizione numero dei voti
+	//se c'è parità ritorno un array di elementi con -1, -1
+	//si può scrivere
+	
+
+}

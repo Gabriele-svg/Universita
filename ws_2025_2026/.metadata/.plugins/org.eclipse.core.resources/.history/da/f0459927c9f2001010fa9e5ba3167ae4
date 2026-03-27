@@ -1,0 +1,32 @@
+package poo.elezione;
+
+import java.io.File;
+import java.util.Iterator;
+import java.util.List;
+
+public class ElezioneImpl extends ElezioneAstratta
+{	//consiglio usare linked list
+	int schedeNulle = 0;
+	List<int[]> schede;
+	
+	public ElezioneImpl(int n, File fT)
+	{	if(n <= 1) throw new IllegalArgumentException("Numero schede non valido");
+		
+		
+	}
+
+	@Override
+	public int schedeNulle()
+	{	return schedeNulle;
+	}
+
+	@Override
+	public Iterator<int[]> iterator()
+	{	return schede.iterator();
+	}
+	
+	public static void main(String []args)
+	{	
+		
+	}
+}

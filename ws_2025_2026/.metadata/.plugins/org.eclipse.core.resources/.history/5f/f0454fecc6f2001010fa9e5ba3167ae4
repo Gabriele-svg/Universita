@@ -1,0 +1,11 @@
+package poo.elezione;
+
+public class ElezioneImpl extends ElezioneAstratta
+{	//consiglio usare linked list
+	
+	public ElezioneImpl(int n, file fT)
+	{	if(n < 1)	throw new IllegalArgumentException("Numero schede non valido");
+		
+	}
+
+}
